@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sycamore Studios — Fine Art Photography</title>
+    <meta
+      name="description"
+      content="Sycamore Studios — fine art photography in Senatobia, Mississippi. Contact Megan for sessions and inquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="mist mist-1"></div>
+      <div class="mist mist-2"></div>
+      <div class="leaf-wash"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top">Sycamore Studios</a>
+      <a class="header-link" href="#contact">Contact</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-brand">
+          <img
+            class="logo"
+            src="assets/logo.jpg"
+            alt="Sycamore Studios — Fine Art Photography"
+            width="2048"
+            height="1025"
+          />
+        </div>
+        <p class="hero-line">
+          Quiet, intentional portraits and fine art photography
+          for moments meant to last.
+        </p>
+        <div class="hero-cta">
+          <a class="cta" href="mailto:megan.sycamorestudios@gmail.com"
+            >Get in touch</a
+          >
+          <a class="cta-secondary" href="tel:+17576960132">(757) 696-0132</a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="section-eyebrow">Find us</p>
+        <h1 class="section-title">Let’s create something beautiful</h1>
+        <p class="section-copy">
+          Reach out by phone or email — or visit the studio in Senatobia.
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            <a href="tel:+17576960132">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">(757) 696-0132</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:megan.sycamorestudios@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">megan.sycamorestudios@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://maps.google.com/?q=103+S+Center+St,+Senatobia,+MS+38668"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact-label">Studio</span>
+              <span class="contact-value"
+                >103 S Center St<br />Senatobia, MS 38668</span
+              >
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Sycamore Studios</p>
+      <p class="footer-note">Fine art photography · Senatobia, Mississippi</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
